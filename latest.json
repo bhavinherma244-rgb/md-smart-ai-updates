@@ -1,0 +1,8 @@
+{
+  "version": "12.36",
+  "sha256": "baf4f2c176913385a934e0fc051b38a11c64522993c08f200bcc595d85125622",
+  "size": 9180180,
+  "zip_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/MD_SMART_AI_Update_v12.36.zip",
+  "notes": "GSTR-9 Table 9 cash double-figure fix (identity payable-ITC); robust for bulk parties.",
+  "published": "2026-12-12"
+}

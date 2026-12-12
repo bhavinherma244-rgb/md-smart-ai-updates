@@ -1,1 +1,9 @@
-# md-smart-ai-updates
+# MD SMART AI — update host
+
+This repo hosts auto-update files for **MD SMART AI / MD Auto Tool** (M D Associates, Vapi).
+
+- `latest.json` — version manifest the tool reads (version, sha256, zip_url).
+- `MD_SMART_AI_Update_v12.36.zip` — the update package for the current version.
+
+The tool checks `latest.json`, compares the version, downloads the zip from `zip_url`,
+verifies the sha256, then installs and restarts. Do not edit by hand unless you know the format.
