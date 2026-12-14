@@ -1,0 +1,336 @@
+{
+  "_note": "GST portal બદલાય તો ફક્ત આ file સુધારો. Code બદલવાની જરૂર નથી.",
+  "login_url": "https://services.gst.gov.in/services/login",
+  "logout_url": "https://services.gst.gov.in/services/logout",
+  "dashboard_url": "https://return.gst.gov.in/returns/auth/dashboard",
+  "home_url": "https://services.gst.gov.in/services/auth/fowelcome",
+  "dashboard_links": [
+    "a[href*='returns/auth/dashboard']",
+    "a:has-text('Returns Dashboard')",
+    "button:has-text('RETURN DASHBOARD')",
+    "a:has-text('RETURN DASHBOARD')"
+  ],
+  "open_dashboard_before_fast": true,
+  "after_login_url_contains": [
+    "/services/auth/",
+    "/returns/auth/"
+  ],
+  "browser_channels": [
+    "chrome",
+    "msedge"
+  ],
+  "headless": false,
+  "selectors": {
+    "username": "#username",
+    "password": "#user_pass",
+    "captcha_input": "#captcha",
+    "captcha_image": "#imgCaptcha",
+    "login_button": "button[type=submit]",
+    "otp_input": "input[name='otp'], #otp",
+    "otp_submit": "button[type=submit]",
+    "error_text": [
+      ".err",
+      ".alert-danger",
+      ".error",
+      "span.error",
+      "p.err"
+    ]
+  },
+  "post_login_dismiss": [
+    "button:has-text('Remind me later')",
+    "a:has-text('Remind me later')",
+    "button:has-text('Skip')",
+    "button:has-text('Close')"
+  ],
+  "bad_password_words": [
+    "invalid username",
+    "invalid password",
+    "incorrect",
+    "locked",
+    "suspended",
+    "cancelled"
+  ],
+  "captcha_words": [
+    "captcha",
+    "letters",
+    "characters"
+  ],
+  "no_data_words": [
+    "data found for the provided",
+    "no data",
+    "no gstr1 data",
+    "no gstr3b data",
+    "no record",
+    "no record for gstr 2b",
+    "no records",
+    "not available",
+    "not been generated",
+    "not filed",
+    "not found",
+    "not generated",
+    "system failure"
+  ],
+  "captcha_attempts": 3,
+  "login_wait_sec": 20,
+  "delay_between_requests_sec": [
+    1.0,
+    2.0
+  ],
+  "delay_between_clients_sec": [
+    2.0,
+    4.0
+  ],
+  "block_errors_before_safe_mode": 3,
+  "turbo_max_workers": 10,
+  "minimize_after_login": true,
+  "safe_steps": [],
+  "data_types": {
+    "gstr2b": {
+      "label": "GSTR-2B",
+      "scope": "month",
+      "multi": false,
+      "file_prefix": "GSTR2B",
+      "learn": {
+        "url_must_contain_any": [
+          "2b"
+        ],
+        "json_must_have_any": [
+          "docdata"
+        ]
+      },
+      "hint": "In the browser: Services → Returns → Returns Dashboard → Financial Year → Period (any month) → SEARCH → GSTR-2B tile → VIEW.",
+      "warmup": {
+        "url": "https://gstr2b.gst.gov.in/gstr2b/auth/gstr2b/summary",
+        "fields": {
+          "finyr": "{fy}",
+          "rtnprd": "{period}",
+          "form": "GSTR2B",
+          "gstin": "{gstin}"
+        },
+        "wait_ms": 2500,
+        "_note": "Seen on the real portal on 11-12-2026: portal enters the GSTR-2B module with this hidden form POST."
+      },
+      "known_endpoints": [
+        {
+          "name": "getdata",
+          "method": "GET",
+          "url_template": "https://gstr2b.gst.gov.in/gstr2b/auth/api/gstr2b/getdata?rtnprd={period}",
+          "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "Content-Type": "application/json"
+          },
+          "referer": "https://gstr2b.gst.gov.in/gstr2b/auth/gstr2b/summary",
+          "file_param": "file_num",
+          "sample": {
+            "period": "102026"
+          },
+          "_note": "Seen on the real portal on 11-12-2026 (GSTR-2B VIEW)."
+        }
+      ],
+      "portal_excel": {
+        "enabled": true,
+        "button_regex": "^download gstr-?2b details\\s*\\(excel\\)$|^download excel$",
+        "big_text_regex": "generate excel file to download|offline download for gstr-?2b",
+        "wait_ms": 1500,
+        "timeout_sec": 90,
+        "_note": "After the data is fetched, the tool also presses the portal's own Excel button and keeps that file (29 sheets, exactly as the portal gives it).",
+        "nodata_text_regex": "either there is no record for gstr ?2b|no record found"
+      }
+    },
+    "gstr2a": {
+      "label": "GSTR-2A",
+      "scope": "month",
+      "multi": true,
+      "file_prefix": "GSTR2A",
+      "learn": {
+        "url_must_contain_any": [
+          "2a"
+        ],
+        "json_must_have_any": [
+          "ctin",
+          "b2b",
+          "b2ba",
+          "cdn",
+          "cdnr",
+          "isd",
+          "impg",
+          "tds",
+          "tcs"
+        ]
+      },
+      "hint": "In the browser: Services → Returns → Returns Dashboard → Financial Year → Period (any month) → SEARCH → GSTR-2A tile → VIEW → open each table one by one (B2B, B2BA, CDNR, CDNRA, ISD, IMPG ...)."
+    },
+    "gstr1": {
+      "label": "GSTR-1",
+      "scope": "month",
+      "multi": true,
+      "capture_pdf": true,
+      "file_prefix": "GSTR1",
+      "learn": {
+        "url_must_contain_any": [
+          "gstr1",
+          "gstr-1",
+          "/r1/",
+          "retsum"
+        ],
+        "json_must_have_any": [
+          "sec_sum",
+          "sec_nm",
+          "b2b",
+          "b2cl",
+          "b2cs",
+          "cdnr",
+          "hsn",
+          "doc_issue",
+          "ttl_val",
+          "ttl_tax"
+        ]
+      },
+      "hint": "In the browser: Services → Returns → Returns Dashboard → Financial Year → Period (a FILED month) → SEARCH → GSTR-1 → VIEW → open GSTR-1 SUMMARY and the tables you want (B2B, B2CL, B2CS, CDNR, EXP, HSN, Documents); also click DOWNLOAD (PDF) if shown.",
+      "warmup": {
+        "kind": "dashboard"
+      },
+      "known_endpoints": [
+        {
+          "name": "summary",
+          "method": "GET",
+          "url_template": "https://return.gst.gov.in/returns/auth/api/gstr1/summary?rtn_prd={period}",
+          "headers": {},
+          "file_param": "file_num",
+          "sample": {
+            "period": "102026"
+          },
+          "_note": "From published GST downloaders (Office Tool, 01-12-2026). Checked on the first client; else Learn."
+        }
+      ],
+      "portal_pdf": {
+        "enabled": true,
+        "tile_regex": "GSTR-?1\\b|Details of outward supplies",
+        "not_regex": "GSTR-?3B|GSTR-?2[AB]",
+        "tile_button_regex": "^view$",
+        "pdf_button_regex": "^download\\s*(filed\\s*)?\\(?pdf\\)?$",
+        "_note": "Filed GSTR-1 PDF: tile → VIEW → DOWNLOAD (PDF).",
+        "summary_button_regex": "^view\\s*summary$"
+      }
+    },
+    "gstr3b": {
+      "label": "GSTR-3B",
+      "scope": "month",
+      "multi": true,
+      "capture_pdf": true,
+      "file_prefix": "GSTR3B",
+      "learn": {
+        "url_must_contain_any": [
+          "3b",
+          "gstr3b",
+          "retsum"
+        ],
+        "json_must_have_any": [
+          "sup_details",
+          "osup_det",
+          "itc_elg",
+          "inward_sup",
+          "intr_ltfee",
+          "tx_pmt",
+          "itc_net"
+        ]
+      },
+      "hint": "In the browser: Services → Returns → Returns Dashboard → Financial Year → Period (a FILED month) → SEARCH → GSTR-3B → VIEW (or 'Prepare Online' of a filed return) and click DOWNLOAD FILED GSTR-3B (PDF).",
+      "warmup": {
+        "kind": "dashboard"
+      },
+      "known_endpoints": [
+        {
+          "name": "taxpayble",
+          "method": "GET",
+          "url_template": "https://return.gst.gov.in/returns/auth/api/gstr3b/taxpayble?rtn_prd={period}",
+          "headers": {},
+          "file_param": "file_num",
+          "sample": {
+            "period": "102026"
+          },
+          "_note": "From published GST downloaders (Office Tool, 01-12-2026). Checked on the first client; else Learn."
+        }
+      ],
+      "portal_pdf": {
+        "enabled": true,
+        "tile_regex": "GSTR-?3B",
+        "not_regex": "GSTR-?2[AB]|GSTR-?1\\b",
+        "tile_button_regex": "^download$",
+        "_note": "Filed GSTR-3B PDF: Returns Dashboard tile → DOWNLOAD (seen live Dec-2026 in the office tool)."
+      }
+    },
+    "ims": {
+      "label": "IMS (Inward Supplies Excel — current position)",
+      "scope": "once",
+      "multi": true,
+      "file_prefix": "IMS",
+      "learn": {
+        "url_must_contain_any": [
+          "ims"
+        ],
+        "json_must_have_any": [
+          "ctin",
+          "stin",
+          "inum",
+          "invoices",
+          "inv",
+          "doc"
+        ]
+      },
+      "hint": "In the browser: Services → Returns → Invoice Management System (IMS) → Inward Supplies → open each table (B2B, B2BA, CN, DN ...).",
+      "flow": "ims",
+      "url": "https://return.gst.gov.in/imsweb/auth/imsDashboard"
+    },
+    "filing": {
+      "label": "Return Filing Status",
+      "scope": "fy",
+      "multi": false,
+      "file_prefix": "Filing_Status",
+      "learn": {
+        "url_must_contain_any": [
+          "filed",
+          "status",
+          "efil",
+          "track",
+          "rolestat",
+          "rtnstat"
+        ],
+        "json_must_have_any": [
+          "rtntype",
+          "EFiledlist",
+          "ret_prd",
+          "rtn_typ",
+          "returnType"
+        ]
+      },
+      "hint": "In the browser: Services → Returns → View Filed Returns (or Track Return Status) → select the Financial Year → SEARCH.",
+      "warmup": {
+        "kind": "dashboard"
+      },
+      "known_endpoints": []
+    },
+    "challan": {
+      "label": "GST Challan receipts (paid in the next month)",
+      "scope": "month",
+      "multi": false,
+      "file_prefix": "GST-Challan",
+      "flow": "challan",
+      "url": "https://payment.gst.gov.in/payment/auth/challanhistory",
+      "learn": {
+        "url_must_contain_any": [
+          "challan"
+        ],
+        "json_must_have_any": [
+          "cpin"
+        ]
+      },
+      "hint": "Services → Payments → Challan History → Search by date → GO → open each CPIN → DOWNLOAD."
+    }
+  },
+  "_note_learned": "What 'Learn' finds is saved in data/learned.json (kept when you update the tool).",
+  "_note_known": "data_types.<type>.known_endpoints = built-in Fast Mode requests (checked on the first client). data_types.<type>.warmup = hidden form POST the portal uses to open that module.",
+  "config_version": 1,
+  "_note_update": "config_version: raise by 1 whenever this file changes, so customers' tools pick it up from the update link.",
+  "stuck_minutes": 6
+}

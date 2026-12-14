@@ -1,6 +1,11 @@
 {
-  "version": "2.4.0",
-  "zip": "",
-  "notes": "MD GST Bulk Downloader \u2014 current version 2.4.0",
-  "published": "2026-12-14"
+  "version": "2.6.2",
+  "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-gst/MD_GST_Bulk_Downloader_v2.6.2_Setup.zip",
+  "notes": "v2.6.2: one OK for 10 captchas, new-captcha button, Fix passwords list, Tally connector, download score, dark/light mode, faster 2B page, QRMP auto-skip",
+  "sha256": "43ddf28a5cca53241b6643a6c2b35f0d7f9aeba53b946f5795da76e64a8e95af",
+  "published": "2026-12-14",
+  "config_version": 1,
+  "config": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-gst/portal_config.json",
+  "due_version": 1,
+  "due": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-gst/due_dates.json"
 }

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "_note": "day = due day in the month AFTER the period (monthly) / AFTER the quarter (quarterly). Edit here or publish on the update link.",
+  "rules": [
+    {
+      "form": "GSTR-1",
+      "who": "Monthly filers",
+      "period": "month",
+      "day": 11
+    },
+    {
+      "form": "IFF (QRMP)",
+      "who": "QRMP — months 1 & 2 of a quarter (optional)",
+      "period": "month",
+      "day": 13,
+      "skip_quarter_end": true
+    },
+    {
+      "form": "GSTR-1 (QRMP)",
+      "who": "QRMP filers — quarterly",
+      "period": "quarter",
+      "day": 13
+    },
+    {
+      "form": "GSTR-3B",
+      "who": "Monthly filers",
+      "period": "month",
+      "day": 20
+    },
+    {
+      "form": "GSTR-3B (QRMP)",
+      "who": "QRMP — Gujarat/Maharashtra & group-1 states",
+      "period": "quarter",
+      "day": 22
+    },
+    {
+      "form": "GSTR-3B (QRMP)",
+      "who": "QRMP — group-2 states",
+      "period": "quarter",
+      "day": 24
+    },
+    {
+      "form": "PMT-06",
+      "who": "QRMP — tax for months 1 & 2",
+      "period": "month",
+      "day": 25,
+      "skip_quarter_end": true
+    },
+    {
+      "form": "CMP-08",
+      "who": "Composition",
+      "period": "quarter",
+      "day": 18
+    },
+    {
+      "form": "GSTR-5",
+      "who": "Non-resident",
+      "period": "month",
+      "day": 13
+    },
+    {
+      "form": "GSTR-6",
+      "who": "ISD",
+      "period": "month",
+      "day": 13
+    },
+    {
+      "form": "GSTR-7",
+      "who": "TDS",
+      "period": "month",
+      "day": 10
+    },
+    {
+      "form": "GSTR-8",
+      "who": "TCS (e-commerce)",
+      "period": "month",
+      "day": 10
+    },
+    {
+      "form": "GSTR-4",
+      "who": "Composition — annual",
+      "period": "fy",
+      "month": 6,
+      "day": 30
+    },
+    {
+      "form": "GSTR-9 / 9C",
+      "who": "Annual return / reconciliation",
+      "period": "fy",
+      "month": 12,
+      "day": 31
+    },
+    {
+      "form": "ITC-04",
+      "who": "Job work (half-yearly / yearly)",
+      "period": "half",
+      "day": 25
+    }
+  ],
+  "overrides": [
+    {
+      "_example": "extension by notification",
+      "form": "GSTR-3B",
+      "period_label": "Nov-2026",
+      "date": "2026-12-20",
+      "note": ""
+    }
+  ]
+}
