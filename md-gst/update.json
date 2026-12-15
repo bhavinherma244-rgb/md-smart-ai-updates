@@ -1,10 +1,10 @@
 {
-  "version": "2.7.2",
-  "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-gst/MD_GST_Bulk_Downloader_v2.7.2_Setup.zip",
-  "notes": "Update to v2.7.2",
-  "sha256": "36f5f6dbcfe655bdc57a2999f97fece33cf265209a6e9571137237164d19d3d6",
-  "published": "2026-12-14",
-  "config_version": 1,
+  "version": "2.8.2",
+  "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-gst/MD_GST_Bulk_Downloader_v2.8.2_Setup.zip",
+  "notes": "Update to v2.8.2",
+  "sha256": "fae5b53192a55901529064abbcf32c81a7368354c94dc47916cd33841ae26ca2",
+  "published": "2026-12-15",
+  "config_version": 2,
   "config": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-gst/portal_config.json",
   "due_version": 1,
   "due": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-gst/due_dates.json"

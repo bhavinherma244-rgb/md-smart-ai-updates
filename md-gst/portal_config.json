@@ -73,12 +73,12 @@
   "captcha_attempts": 3,
   "login_wait_sec": 20,
   "delay_between_requests_sec": [
-    1.0,
-    2.0
+    0.5,
+    1.0
   ],
   "delay_between_clients_sec": [
-    2.0,
-    4.0
+    1.0,
+    2.0
   ],
   "block_errors_before_safe_mode": 3,
   "turbo_max_workers": 10,
@@ -330,7 +330,7 @@
   },
   "_note_learned": "What 'Learn' finds is saved in data/learned.json (kept when you update the tool).",
   "_note_known": "data_types.<type>.known_endpoints = built-in Fast Mode requests (checked on the first client). data_types.<type>.warmup = hidden form POST the portal uses to open that module.",
-  "config_version": 1,
+  "config_version": 2,
   "_note_update": "config_version: raise by 1 whenever this file changes, so customers' tools pick it up from the update link.",
   "stuck_minutes": 6
 }
