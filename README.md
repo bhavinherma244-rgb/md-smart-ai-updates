@@ -7,3 +7,5 @@ This repo hosts auto-update files for **MD SMART AI / MD Auto Tool** (M D Associ
 
 The tool checks `latest.json`, compares the version, downloads the zip from `zip_url`,
 verifies the sha256, then installs and restarts. Do not edit by hand unless you know the format.
+
+Other tools hosted here: `md-gst/` (MD GST Bulk Downloader), `herma-global-360/` (HERMA GLOBAL 360).
