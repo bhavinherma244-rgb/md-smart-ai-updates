@@ -1,13 +1,15 @@
 {
  "app": "MD GSTR-9 9C",
- "version": "12.49",
+ "version": "12.49.1",
  "date": "18-12-2026",
  "notes": [
-  "MD GSTR-9 & 9C (04) - protected release. Updates now come from M D Associates GitHub (no office server / sheet needed)."
+  "v12.49.1: program files now locked like MD SMART AI (encrypted) - nothing changes in your work, data or licence.",
+  "v12.49 GSTR-9 / 9C (tested on TECHNO PLAST): (1) Tally GRN / MRN voucher types ('GRN MFG', 'MRN', 'BDGRN', 'BDMRN') that repeat the supplier's purchase bill are left out when the same party + value bill is there - purchases, books ITC (9C 12A) and capital goods 6B were counted twice. (2) Table 17 HSN made equal to the books RATE-WISE (0% / 12% / 18% each): the HSN difference no longer lands on one 18% line (31 lakh of exports was shown at 18%). (3) 9C Table 9: a bill with one GST rate + an exempt part is split (taxed part = tax / rate) - was all put at 18%.",
+  "v12.48 TOOL NEVER STAYS CLOSED: (1) the GSTR-9 window kept showing 'localhost refused to connect' because the tool's background server stopped - one cause: the 04 tool could take the all-in-one MD Auto Tool update (office server / Google sheet) and restart itself - it now never takes that update. (2) START_GSTR9 stays in the background as a watchdog: if the server ever stops it is started again within 10 seconds (press Reload / F5 in the window). (3) Every stop is written with its reason in _launch_log.txt and the server log (no more empty log). (4) Two GST registrations in one Tally company (e.g. Gujarat 24.. + DNH 26..): the voucher type naming the place ('Purchase GJ', 'Purchase Daman', 'Creditnote DNH') now decides the GSTIN when the tax type agrees; a sale whose bill no. differs from GSTR-1 is matched by party GSTIN + value of the month; an IGST sale to a third-state party that is not in this GSTIN's GSTR-1 (or before its first return) goes to the other GSTIN. Tested on SHRI DUTT EXPORT DNH: books sales = GSTR-1 and books ITC = 7J to the rupee (9C 5R and 12F = 0). (5) Tally voucher types 'Creditnote' / 'Cr Note' / 'Debitnote' (no space) are read as credit / debit notes - they were taken as Journal. (6) GSTR-9C 'mandatory / not required' line now uses the PAN aggregate turnover (all GSTINs of the PAN). (7) Tally: ledgers like 'Freight on Sales @ 18% (IGST)', 'Shipping Charges @ 18% (IGST)', 'Job Work Exp @ 18% (IGST)' are taxable value, not tax (the tax word in brackets fooled the reader - sales were short, ITC was high). (8) Asset bought by a Purchase voucher to an 'Assets Purchase' ledger and moved to Machinery / Computer / AC by Journal -> its GST is capital goods ITC (6B), list in sheet Capital_Goods; imported capital goods go to 6E capital goods (JSON too); freight / shipping / insurance added to the machine cost are listed apart as input services. (9) Debit note with a SALES ledger = sales debit note (more turnover); credit note from a supplier (expense ledger) = purchase side. Own voucher types like 'ITC Credit Recd' (supplier GSTIN + input tax) are read as purchase bills. (10) Import bills in the purchase register are not counted twice with 6E in 9C 12A. Tested on SHIVA MECHSOL: 9C 5R from 3.02 lakh to Rs 50, 9C 9R tax to Rs 2. (11) GSTR-9C JSON now in the exact layout the GST portal saves (checked with a portal GSTR9C_Save.json): reasons numbered RSN1, RSN2..; Table 9 / 11 with all rate rows ('5', '5RC', '18' ...); Table 7 books / GSTR-9 keys were the wrong way round; Table 8 reason; Table 14 expense-wise ITC (capital goods = CAPGDS); add_liab, *_ecom keys, act_name (default Income Tax Act 1961). (12) 9C 12E and Table 14 'ITC claimed' = GSTR-9 7J exactly (portal errors RET9C91132 / RET9C91135 if not); Table 14 lines add up to 7J, so its unreconciled ITC is 0 (RET9C91137). (13) Portal 'GSTR-9 files': Table 8A Excel - the portal only STARTS making it on the first ask ('Initiated'); the tool now keeps asking every 15 sec (up to 5 min, other files are taken first) and downloads it as soon as it is GENERATED - no need to run again. (14) Portal NIL question page: the portal shows the question first and puts its own Yes / No tick a few seconds later - the tool now waits up to 40 sec for that tick (it was reading the page too early and skipping the party)."
  ],
- "sha256": "0fa56302ebf184127acaca4db6cbc647b01cdf5500eebddb9a883dcfc25ddb36",
- "size": 8051354,
- "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/04-gstr9/04-gstr9_v12.49.zip",
+ "sha256": "ced12055e3a8118463b85cc32456230cb5e9b65186c624a2a8c63d02bcb74926",
+ "size": 7228677,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/04-gstr9/04-gstr9_v12.49.1.zip",
  "pythons": [
   "cp310",
   "cp311",
@@ -15,5 +17,5 @@
   "cp313",
   "cp314"
  ],
- "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/04-gstr9/MD_GSTR-9_9C_Setup_v12.49.exe"
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/04-gstr9/MD_GSTR-9_9C_Setup_v12.49.1.exe"
 }

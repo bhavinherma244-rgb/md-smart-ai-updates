@@ -1,18 +1,20 @@
 {
  "app": "MD Audit Pro",
- "version": "1.3.5",
+ "version": "1.3.6",
  "date": "18-12-2026",
  "notes": [
+  "v1.3.6: program files now locked like MD SMART AI (encrypted) - nothing changes in your work, data or licence.",
   "Year finished (books till 31 March): the result now shows the exact book figures - nothing is added from last year. Last year's expenses not booked this year are only listed to check.",
   "Company names by year understood in every style: 'ABC 2026-27', 'ABC 2025-26 FINAL', 'ABC - (24-25)', 'ABC FY 2024-2025'.",
   "Tested on real TallyPrime (AJAB GAJAB SAREE 2026-27): Balance Sheet now always tallies - Profit & Loss A/c is struck the way Tally does it (brought forward + profit of the year).",
   "43B list: only real statutory dues (PF, ESI, professional tax, GST / TDS payable, bonus, gratuity, leave encashment).",
   "Companies are read from EVERY TallyPrime window on this PC (ports 9000-9003, 9999), so 'ABC 2025-26' open in a second Tally window is found too (that window needs its own port in F1 > Settings > Connectivity).",
-  "Last year's books are kept on the PC only when they really have that year's figures."
+  "Last year's books are kept on the PC only when they really have that year's figures.",
+  "Tally companies by year found by themselves: with 'ABC 2025-26' and 'ABC 2026-27' open, Year 2026-27 uses both (last year + this year) and Year 2025-26 uses the 2025-26 company - nothing to set in the client."
  ],
- "sha256": "9e85fbfd541cd36b1e4033f706bf7cd0ea3e89ea16c42e7e7f226949d810a7b9",
- "size": 982653,
- "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/05-audit/05-audit_v1.3.5.zip",
+ "sha256": "568d9126784320cfd08a7db407eab8a31af42b85af173023e06dd981b681fd5d",
+ "size": 821220,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/05-audit/05-audit_v1.3.6.zip",
  "pythons": [
   "cp310",
   "cp311",
@@ -20,5 +22,5 @@
   "cp313",
   "cp314"
  ],
- "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/05-audit/MD_Audit_Pro_Setup_v1.3.5.exe"
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/05-audit/MD_Audit_Pro_Setup_v1.3.6.exe"
 }

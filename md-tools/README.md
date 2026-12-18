@@ -11,7 +11,7 @@
 | `05-audit` | MD Audit Pro | `md-tools/05-audit/version.json` |
 
 Each `version.json` has the version, notes, the SHA-256 and the link of the zip. The tool downloads the zip only if the
-SHA-256 matches, keeps `data\` (clients, settings, licence) and restarts. The zip has compiled byte-code (Python 3.10-3.14), not source.
+SHA-256 matches, keeps `data\` (clients, settings, licence) and restarts. Every program file in the zip is encrypted byte-code (Python 3.10-3.14), not source.
 
 
 ## New client

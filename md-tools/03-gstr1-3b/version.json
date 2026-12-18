@@ -1,16 +1,17 @@
 {
  "app": "MD Returns Pro",
- "version": "1.2.0",
+ "version": "1.2.1",
  "date": "18-12-2026",
  "notes": [
+  "v1.2.1: program files now locked like MD SMART AI (encrypted) - nothing changes in your work, data or licence.",
   "Auto update: when new program files come in the tool folder, the running tool restarts by itself (when nobody is working) and the page shows 'New version - click to reload'; opening the tool stops an older running copy. Internet update (GitHub) is on by default and checked every 3 hours.",
   "IGST / CGST / SGST totals",
   "Correct bills by hand + party GSTIN fix in Tally",
   "Faster"
  ],
- "sha256": "532b7df45076eaad79d52d071a3c80d4d15adcf8d4028488dceaadfed4065959",
- "size": 2163549,
- "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/03-gstr1-3b/03-gstr1-3b_v1.2.0.zip",
+ "sha256": "4a04d790215500e369eca5a282a494cfe385f02e1d8c6c186b06222858abd00a",
+ "size": 1900740,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/03-gstr1-3b/03-gstr1-3b_v1.2.1.zip",
  "pythons": [
   "cp310",
   "cp311",
@@ -18,5 +19,5 @@
   "cp313",
   "cp314"
  ],
- "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/03-gstr1-3b/MD_Returns_Pro_Setup_v1.2.0.exe"
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/03-gstr1-3b/MD_Returns_Pro_Setup_v1.2.1.exe"
 }

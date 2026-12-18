@@ -1,18 +1,20 @@
 {
  "app": "MD Tally Pro",
- "version": "1.5.0",
+ "version": "1.5.1",
  "date": "18-12-2026",
  "notes": [
+  "v1.5.1: program files now locked like MD SMART AI (encrypted) - nothing changes in your work, data or licence.",
   "v1.5.0: Entry from Tally view with Tally keys - F4 Contra, F5 Payment, F6 Receipt, F7 Journal, F8 Sales, F9 Purchase (GST helper fills CGST/SGST or IGST and round off), Ctrl+A save, Alt+C new ledger, on a voucher Alt+A alter and Alt+D delete. Filed GST month / locked period asks first. Detailed / Condensed is now Alt+F1.",
   "v1.4.2: Tally view works from the keyboard like Tally - ↑ ↓ PgUp PgDn Home End, Enter open, Esc back, F2 period, F5 / Alt+F1 detailed-condensed, Alt+G Go To (any report, group or ledger), B Balance Sheet, P Profit & Loss, T Trial Balance, D Day Book, Ctrl+F find ledger, Alt+P print, Alt+E export (Excel CSV), Ctrl+R refresh.",
   "v1.4.1: Tally view - Balance Sheet and Profit & Loss now in Tally's own format: F5 Detailed / Condensed, sub-groups and ledgers under each group, Opening / Closing Stock, Gross Profit c/o-b/f, Nett Profit / Loss, Profit & Loss A/c (opening, current period, transferred). Click any line to open it, like Tally.",
   "v1.4.0: NEW 'Tally view' - Trial Balance > Group > Ledger > Voucher, Balance Sheet, Profit & Loss and Day Book shown the Tally way, live from Tally (Enter / Esc / arrow keys). Month work now runs in the background and shows every step live; '🔴 Open Live tab' shows the work in a separate tab.",
   "v1.3.1: Month work - step 0 shows THIS client's own pattern (learned from the whole year); month-end card/POS -> debtors JV when the client uses it; GST filed-month guard (a month with GSTR-3B in the folder = filed: work that changes the return figures is stopped and shown first); 'Books locked up to' date for TDS / income-tax / other returns; data entry check (double entry, suspense, GST rate, IGST+CGST, round off, cash limit, TDS not deducted).",
-  "v1.3.0: NEW 'Month work' icon - checks one month against this company's own pattern and does the pending work: 1 Sales as per bank POS (split / new daily bills, GSTR-3B totals kept exactly), 2 GST journals as per GSTR-3B, 3 GST payments posted to Suspense, 4 GSTR-2B bills not in books, 5 tax balance. Tick + Start; errors show on screen."
+  "v1.3.0: NEW 'Month work' icon - checks one month against this company's own pattern and does the pending work: 1 Sales as per bank POS (split / new daily bills, GSTR-3B totals kept exactly), 2 GST journals as per GSTR-3B, 3 GST payments posted to Suspense, 4 GSTR-2B bills not in books, 5 tax balance. Tick + Start; errors show on screen.",
+  "Auto update: when new program files come in the tool folder, the running tool restarts by itself (when nobody is working) and the page shows 'New version - click to reload'; opening the tool stops an older running copy. Internet update (GitHub) is on by default and checked every 3 hours."
  ],
- "sha256": "9caad77b825a0dc50a354df9b09ac1ec5b3ea774d6c3b0c4411dd00d4da37203",
- "size": 1960182,
- "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/02-tally-entry_v1.5.0.zip",
+ "sha256": "af6d2c299a81513680748ec0613817ec5baabc41641496149e7b6a59f20896c7",
+ "size": 1749829,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/02-tally-entry_v1.5.1.zip",
  "pythons": [
   "cp310",
   "cp311",
@@ -20,5 +22,5 @@
   "cp313",
   "cp314"
  ],
- "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/MD_Tally_Pro_Setup_v1.5.0.exe"
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/MD_Tally_Pro_Setup_v1.5.1.exe"
 }
