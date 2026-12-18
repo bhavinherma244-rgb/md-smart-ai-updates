@@ -4,6 +4,7 @@
 
 | Folder | Tool | Client reads |
 |---|---|---|
+| `00-home` | MD Home (one icon for all tools, licence lock per tool) | `md-tools/00-home/version.json` |
 | `01-refund` | MD Refund Pro | `md-tools/01-refund/version.json` |
 | `02-tally-entry` | MD Tally Pro | `md-tools/02-tally-entry/version.json` |
 | `03-gstr1-3b` | MD GST Returns Pro | `md-tools/03-gstr1-3b/version.json` |
@@ -17,3 +18,5 @@ SHA-256 matches, keeps `data\` (clients, settings, licence) and restarts. Every 
 ## New client
 Give only the `*_Setup_v*.exe` of the tool (link is `setup_url` in its version.json). It installs Python if missing, the parts, a Desktop icon,
 and opens the tool. After that every update comes from this folder by itself.
+
+One setup for everything: `00-home/MD_Home_All_Tools_Setup_v*.exe` installs MD Home + all 5 tools. Only the tools whose licence key is on the PC open.

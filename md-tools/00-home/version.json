@@ -1,0 +1,20 @@
+{
+ "app": "MD Home",
+ "version": "1.0.0",
+ "date": "18-12-2026",
+ "notes": [
+  "MD Home: one icon for the MD tools 01-05. Each tool opens in its own window only when its licence is on this PC; one key can open one or many tools."
+ ],
+ "sha256": "06bc4d773d70a715c514ba8a92844ab9aa7d7f95b197797f398f0f5b8235988a",
+ "size": 197676,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/00-home/00-home_v1.0.0.zip",
+ "pythons": [
+  "cp310",
+  "cp311",
+  "cp312",
+  "cp313",
+  "cp314"
+ ],
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/00-home/MD_Home_Setup_v1.0.0.exe",
+ "all_tools_setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/00-home/MD_Home_All_Tools_Setup_v1.0.0.exe"
+}
