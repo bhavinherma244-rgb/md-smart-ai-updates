@@ -1,0 +1,19 @@
+{
+ "app": "MD GSTR-9 9C",
+ "version": "12.49",
+ "date": "18-12-2026",
+ "notes": [
+  "MD GSTR-9 & 9C (04) - protected release. Updates now come from M D Associates GitHub (no office server / sheet needed)."
+ ],
+ "sha256": "0fa56302ebf184127acaca4db6cbc647b01cdf5500eebddb9a883dcfc25ddb36",
+ "size": 8051354,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/04-gstr9/04-gstr9_v12.49.zip",
+ "pythons": [
+  "cp310",
+  "cp311",
+  "cp312",
+  "cp313",
+  "cp314"
+ ],
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/04-gstr9/MD_GSTR-9_9C_Setup_v12.49.exe"
+}

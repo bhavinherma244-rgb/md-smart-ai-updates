@@ -10,8 +10,8 @@
   "v1.3.1: Month work - step 0 shows THIS client's own pattern (learned from the whole year); month-end card/POS -> debtors JV when the client uses it; GST filed-month guard (a month with GSTR-3B in the folder = filed: work that changes the return figures is stopped and shown first); 'Books locked up to' date for TDS / income-tax / other returns; data entry check (double entry, suspense, GST rate, IGST+CGST, round off, cash limit, TDS not deducted).",
   "v1.3.0: NEW 'Month work' icon - checks one month against this company's own pattern and does the pending work: 1 Sales as per bank POS (split / new daily bills, GSTR-3B totals kept exactly), 2 GST journals as per GSTR-3B, 3 GST payments posted to Suspense, 4 GSTR-2B bills not in books, 5 tax balance. Tick + Start; errors show on screen."
  ],
- "sha256": "780af34939114cf96078b4e4cf14ed1cc1b9ab7399f5c57a8f042af97f51b56f",
- "size": 1958283,
+ "sha256": "9caad77b825a0dc50a354df9b09ac1ec5b3ea774d6c3b0c4411dd00d4da37203",
+ "size": 1960182,
  "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/02-tally-entry_v1.5.0.zip",
  "pythons": [
   "cp310",
@@ -19,5 +19,6 @@
   "cp312",
   "cp313",
   "cp314"
- ]
+ ],
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/MD_Tally_Pro_Setup_v1.5.0.exe"
 }

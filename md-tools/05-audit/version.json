@@ -10,8 +10,8 @@
   "Companies are read from EVERY TallyPrime window on this PC (ports 9000-9003, 9999), so 'ABC 2025-26' open in a second Tally window is found too (that window needs its own port in F1 > Settings > Connectivity).",
   "Last year's books are kept on the PC only when they really have that year's figures."
  ],
- "sha256": "1d408e1aa757af015b1b63e818e336e9ac8293674e8411c1bff3c2d865178fb4",
- "size": 980732,
+ "sha256": "9e85fbfd541cd36b1e4033f706bf7cd0ea3e89ea16c42e7e7f226949d810a7b9",
+ "size": 982653,
  "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/05-audit/05-audit_v1.3.5.zip",
  "pythons": [
   "cp310",
@@ -19,5 +19,6 @@
   "cp312",
   "cp313",
   "cp314"
- ]
+ ],
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/05-audit/MD_Audit_Pro_Setup_v1.3.5.exe"
 }

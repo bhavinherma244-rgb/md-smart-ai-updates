@@ -10,8 +10,8 @@
   "v1.5.4 Navi refund category (GSTN Advisory 691, 01-12-2026 thi): 'Merchant exporter ne 0.1% supply' (Notfn 40/2017-CT(R), Nov-2024 thi) - inverted jevi working, 0.1% rate jate",
   "Navi category: 'Export pachhi bhav vadhyo - vadharano IGST pacho' (Circular 226/20/2024) - template Excel, checks (SB 7 digit, port, BRC/FIRC, 3B ma IGST bharyo), Statement 9A/9B jevu Excel"
  ],
- "sha256": "20a71c3ae6dad6c174c6b42eb249676125b1d761bef4af923425dee0981b1834",
- "size": 3574942,
+ "sha256": "045ee1afaacb94b55136af60beb125105ab9416c3424f764e514b0c11ce82273",
+ "size": 3576838,
  "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/01-refund_v1.5.5.zip",
  "pythons": [
   "cp310",
@@ -19,5 +19,6 @@
   "cp312",
   "cp313",
   "cp314"
- ]
+ ],
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/MD_Refund_Pro_Setup_v1.5.5.exe"
 }

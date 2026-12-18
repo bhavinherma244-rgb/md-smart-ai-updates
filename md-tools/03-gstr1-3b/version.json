@@ -8,8 +8,8 @@
   "Correct bills by hand + party GSTIN fix in Tally",
   "Faster"
  ],
- "sha256": "f33be3c8f44d57ade20fa33f7fd6328706f0f9b26f5bde3eb5e2d5ae8a9b3bea",
- "size": 2161623,
+ "sha256": "532b7df45076eaad79d52d071a3c80d4d15adcf8d4028488dceaadfed4065959",
+ "size": 2163549,
  "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/03-gstr1-3b/03-gstr1-3b_v1.2.0.zip",
  "pythons": [
   "cp310",
@@ -17,5 +17,6 @@
   "cp312",
   "cp313",
   "cp314"
- ]
+ ],
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/03-gstr1-3b/MD_Returns_Pro_Setup_v1.2.0.exe"
 }
