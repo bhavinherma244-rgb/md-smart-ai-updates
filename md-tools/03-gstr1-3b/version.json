@@ -1,0 +1,21 @@
+{
+ "app": "MD Returns Pro",
+ "version": "1.2.0",
+ "date": "18-12-2026",
+ "notes": [
+  "Auto update: when new program files come in the tool folder, the running tool restarts by itself (when nobody is working) and the page shows 'New version - click to reload'; opening the tool stops an older running copy. Internet update (GitHub) is on by default and checked every 3 hours.",
+  "IGST / CGST / SGST totals",
+  "Correct bills by hand + party GSTIN fix in Tally",
+  "Faster"
+ ],
+ "sha256": "f33be3c8f44d57ade20fa33f7fd6328706f0f9b26f5bde3eb5e2d5ae8a9b3bea",
+ "size": 2161623,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/03-gstr1-3b/03-gstr1-3b_v1.2.0.zip",
+ "pythons": [
+  "cp310",
+  "cp311",
+  "cp312",
+  "cp313",
+  "cp314"
+ ]
+}

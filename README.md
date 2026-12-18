@@ -9,3 +9,5 @@ The tool checks `latest.json`, compares the version, downloads the zip from `zip
 verifies the sha256, then installs and restarts. Do not edit by hand unless you know the format.
 
 Other tools hosted here: `md-gst/` (MD GST Bulk Downloader), `herma-global-360/` (HERMA GLOBAL 360).
+
+MD numbered tools (01 Refund, 02 Tally Entry, 03 GSTR-1/3B, 05 Audit): see `md-tools/README.md`.
