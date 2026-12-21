@@ -1,20 +1,20 @@
 {
  "app": "MD Refund Pro",
- "version": "1.7.2",
+ "version": "1.7.3",
  "date": "21-12-2026",
  "notes": [
+  "v1.7.3 STAMP + SIGNATURE: in Party (Edit) add the party's stamp and signature picture, signatory name and designation - every declaration / undertaking gets them (white background removed), and the declarations PDF is made in UPLOD (MS Word on the PC) so it goes to the portal with the other documents.",
   "v1.7.2 SEND TO CLIENT: on every refund (My refunds, Easy refund, result page) a 'Send' button makes the message with the key figures (turnover, tax payable, ATT, Net ITC, period-wise parts, refund head-wise, documents needed) - edit it, then WhatsApp / Gmail / mail app opens with it; you press Send. Mobile / e-mail typed there is kept on the party.",
   "v1.7.1 Audit fixes: a REVIEWED working (Inward_ITC 'Corrected category' + HSN, Sales 'Exclude from (1)') given as your working is followed fully (Harsil Aug-Nov now gives exactly the reviewed 9,50,560). HSN of a bill is also taken from the portal JSON kept in the party's REFUND folders. Categories typed like 'Trading (out)' are understood. A sale mark still matches when the HSN is written differently.",
   "v1.7.0 EASY REFUND screen (opens first): choose the party - the tool finds the last refund with ARN in its REFUND folders and the last GSTR-3B, fills the pending months, one button makes the refund, one button makes the FINAL folder (REFUND\\<n>. <months> FINAL <date> with 0_DETAILS.txt), one button applies on the GST portal. My refunds: new Apply and Final buttons on every refund not yet filed; a portal box shows each step. You type user ID, password, captcha, OTP and press the final Submit. Correct and make again: My refunds > Open shows the working; change bill Type and HSN on screen, or open the working Excel (Annexure-B Category / HSN, Excluded ITC Reason, GSTR-1 Sales Remark), save it and press 'Read my Excel and make again' - JSON, Statement-1A and pre-check are made again. Apply warns when a portal draft was saved with an earlier working. HSN still missing -> read from running TallyPrime (bill, stock item, group, GST classification, ledger). READY check on every refund: Annexure-B and Statement-1A errors, ITC vs 3B, credit ledger (CompuOffice download shown for comparison), typed HSN, CA certificate - green / yellow / red.",
   "v1.6.3 GSTR-2B: credit notes / invoices REJECTED in IMS are not taken (they are not in the 3B ITC). Purchase bills without HSN get the supplier's HSN from the party's earlier Annexure-B files in its REFUND folders. Sales without HSN in Tally get the HSN filed in the party's GSTR-1 JSON (table 12), or the new 'Sales HSN' party setting (rate=HSN), so Statement-1A has no HSN errors. Purchase HSN can be set in REFUND_EDITS ('hsn'). GSTR-1/3B PDF copies in UPLOD are no longer doubled (GSTR_1_GSTR_1_...).",
   "v1.6.2 Rule 89(5) period-wise: tax periods up to Oct-2026 use the earlier formula (tax x Net ITC / inputs + input services ITC), periods from Nov-2026 the new formula (Notfn 05/2026-CT). A claim running over 01-11-2026 is worked in two parts and the working shows the Table-1 col (2) figure to enter on the portal. The other formula is shown for record.",
   "v1.6.1 Smart checks: (1) a 2B bill claimed in the next month's 3B that an earlier working kept out is counted as input (with a note); (2) lab testing / transport / consultancy and SAC 99xx bills go to Input Services; (3) input bills carrying your own output SAC get the supplier's usual HSN; (4) list of parties whose GSTIN in Tally differs from GSTR-2B.",
-  "v1.6.0 Simple format: the department working has only Working, GSTR-1 Sales, Annexure-B, Excluded ITC, ITC Recon and Statement-1A, all in one plain look (Calibri 10, numbers 0.00, A4, Working on one page, headers repeated when printed). Long notes are comments on the figure. The two check lists (Parties - Confirm, 2B not in this 3B) are in a separate CHECK_LIST file.",
-  "v1.5.6: program files now locked like MD SMART AI (encrypted) - nothing changes in your work, data or licence."
+  "v1.6.0 Simple format: the department working has only Working, GSTR-1 Sales, Annexure-B, Excluded ITC, ITC Recon and Statement-1A, all in one plain look (Calibri 10, numbers 0.00, A4, Working on one page, headers repeated when printed). Long notes are comments on the figure. The two check lists (Parties - Confirm, 2B not in this 3B) are in a separate CHECK_LIST file."
  ],
- "sha256": "a34176dcb6b3f8215c717d99d6e04ad427b871cc504bf2dde2b835caef855025",
- "size": 3381626,
- "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/01-refund_v1.7.2.zip",
+ "sha256": "39723bae0314e97c500dc1eeba707b123ae5feb1a8cbd492545b05f5092a09d4",
+ "size": 3397408,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/01-refund_v1.7.3.zip",
  "pythons": [
   "cp310",
   "cp311",
@@ -22,5 +22,5 @@
   "cp313",
   "cp314"
  ],
- "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/MD_Refund_Pro_Setup_v1.7.2.exe"
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/MD_Refund_Pro_Setup_v1.7.3.exe"
 }
