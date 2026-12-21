@@ -1,20 +1,20 @@
 {
  "app": "MD Refund Pro",
- "version": "1.6.1",
+ "version": "1.6.3",
  "date": "21-12-2026",
  "notes": [
+  "v1.6.3 GSTR-2B: credit notes / invoices REJECTED in IMS are not taken (they are not in the 3B ITC). Purchase bills without HSN get the supplier's HSN from the party's earlier Annexure-B files in its REFUND folders. Sales without HSN in Tally get the HSN filed in the party's GSTR-1 JSON (table 12), or the new 'Sales HSN' party setting (rate=HSN), so Statement-1A has no HSN errors. Purchase HSN can be set in REFUND_EDITS ('hsn'). GSTR-1/3B PDF copies in UPLOD are no longer doubled (GSTR_1_GSTR_1_...).",
+  "v1.6.2 Rule 89(5) period-wise: tax periods up to Oct-2026 use the earlier formula (tax x Net ITC / inputs + input services ITC), periods from Nov-2026 the new formula (Notfn 05/2026-CT). A claim running over 01-11-2026 is worked in two parts and the working shows the Table-1 col (2) figure to enter on the portal. The other formula is shown for record.",
   "v1.6.1 Smart checks: (1) a 2B bill claimed in the next month's 3B that an earlier working kept out is counted as input (with a note); (2) lab testing / transport / consultancy and SAC 99xx bills go to Input Services; (3) input bills carrying your own output SAC get the supplier's usual HSN; (4) list of parties whose GSTIN in Tally differs from GSTR-2B.",
   "v1.6.0 Simple format: the department working has only Working, GSTR-1 Sales, Annexure-B, Excluded ITC, ITC Recon and Statement-1A, all in one plain look (Calibri 10, numbers 0.00, A4, Working on one page, headers repeated when printed). Long notes are comments on the figure. The two check lists (Parties - Confirm, 2B not in this 3B) are in a separate CHECK_LIST file.",
   "v1.5.6: program files now locked like MD SMART AI (encrypted) - nothing changes in your work, data or licence.",
   "v1.5.5 Export LUT / SEZ portal steps (GST official manual mujab): Statement-3 / 5 upload + Annexure-B, Statement-3A ma zero-rated turnover + ATT, Net ITC portal na aankda thi vadhare nahi (fakt ochhu)",
   "LUT: 'I have a valid LUT number' tick + RFD-11 reference - dar party ane varsh mate yaad rahe",
-  "Nature of business dar refund type mate alag (inverted / export / SEZ / merchant exporter) ane party pramane yaad",
-  "Dar refund type ni badhi statement validate thay pachhi j form bharay",
-  "v1.5.4 Navi refund category (GSTN Advisory 691, 01-12-2026 thi): 'Merchant exporter ne 0.1% supply' (Notfn 40/2017-CT(R), Nov-2024 thi) - inverted jevi working, 0.1% rate jate"
+  "Nature of business dar refund type mate alag (inverted / export / SEZ / merchant exporter) ane party pramane yaad"
  ],
- "sha256": "31cadf677ae77f20a19dca47cffcdda79067da651428a986c2107a0b59e3a86e",
- "size": 3194150,
- "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/01-refund_v1.6.1.zip",
+ "sha256": "372909261d7ab164c9502412eee5cf93c2160b63e3708efb27f59fd89393a2d2",
+ "size": 3240827,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/01-refund_v1.6.3.zip",
  "pythons": [
   "cp310",
   "cp311",
@@ -22,5 +22,5 @@
   "cp313",
   "cp314"
  ],
- "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/MD_Refund_Pro_Setup_v1.6.1.exe"
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/01-refund/MD_Refund_Pro_Setup_v1.6.3.exe"
 }
