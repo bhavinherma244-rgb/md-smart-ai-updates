@@ -1,20 +1,20 @@
 {
  "app": "MD Tally Pro",
- "version": "1.5.5",
+ "version": "1.6.0",
  "date": "21-12-2026",
  "notes": [
+  "v1.6.0 Tool now learns the client's FULL entry way, kind by kind (cash/card sales, party sales, purchase, journal): voucher type, item invoice or accounting voucher, item used for each GST rate, narration (empty / same text / own), round off, bill no. series. It learns only from the client's own entries (bills the tool made are left out) and every new bill, purchase from 2B and journal is written that way. New '0b' list shows every entry of the month written another way; new '1f' re-makes purchase bills made by the tool the client's way.",
   "v1.5.5 Month work is safer: if Tally refuses to delete one old bill while re-making bills, the tool still makes all the other bills at once (earlier it stopped and the deleted bills stayed missing). The bill that could not be deleted is left as it is - press Start again.",
   "v1.5.4 Month work makes sales bills exactly like the client's own bills: when the client writes ITEM INVOICES (e.g. item 'Item 5%(5407)' with Gst Sales, CGST, SGST) the tool's daily POS bills, month-end bills and party bills are also item invoices with the same item per GST rate. Old tool bills written as plain accounting vouchers are made again as item invoices (same date, number, party and amounts). Tally is read month by month (faster, no hang).",
   "v1.5.3 Month work: new step '1e Bills for money received from parties' - a debtor party's money came in the bank but it has no sales bill: the tool makes the bill (old dues paid first, the party's own GST rate, CGST+SGST or IGST by its GSTIN, its own bill series e.g. A7). A draft GSTR-3B in the folder is no longer taken as a filed return.",
   "v1.5.2 Month work follows the client's sales pattern fully: (1) daily card / POS bills are written with the client's own narration style (e.g. no narration, like AJAB GAJAB); (2) new step '1c Month-end other sales' - when the client adds other (cash) sales bills on the last day of the month, the tool shows the past months and asks the month's amount (box + Make), then makes the same number of bills the same way; (3) new step '1d' re-makes tool-made bills that do not match the client's pattern (same date, number and amounts).",
   "v1.5.1: program files now locked like MD SMART AI (encrypted) - nothing changes in your work, data or licence.",
   "v1.5.0: Entry from Tally view with Tally keys - F4 Contra, F5 Payment, F6 Receipt, F7 Journal, F8 Sales, F9 Purchase (GST helper fills CGST/SGST or IGST and round off), Ctrl+A save, Alt+C new ledger, on a voucher Alt+A alter and Alt+D delete. Filed GST month / locked period asks first. Detailed / Condensed is now Alt+F1.",
-  "v1.4.2: Tally view works from the keyboard like Tally - ↑ ↓ PgUp PgDn Home End, Enter open, Esc back, F2 period, F5 / Alt+F1 detailed-condensed, Alt+G Go To (any report, group or ledger), B Balance Sheet, P Profit & Loss, T Trial Balance, D Day Book, Ctrl+F find ledger, Alt+P print, Alt+E export (Excel CSV), Ctrl+R refresh.",
-  "v1.4.1: Tally view - Balance Sheet and Profit & Loss now in Tally's own format: F5 Detailed / Condensed, sub-groups and ledgers under each group, Opening / Closing Stock, Gross Profit c/o-b/f, Nett Profit / Loss, Profit & Loss A/c (opening, current period, transferred). Click any line to open it, like Tally."
+  "v1.4.2: Tally view works from the keyboard like Tally - ↑ ↓ PgUp PgDn Home End, Enter open, Esc back, F2 period, F5 / Alt+F1 detailed-condensed, Alt+G Go To (any report, group or ledger), B Balance Sheet, P Profit & Loss, T Trial Balance, D Day Book, Ctrl+F find ledger, Alt+P print, Alt+E export (Excel CSV), Ctrl+R refresh."
  ],
- "sha256": "bee932816625df9d59d7708c92e886ff5ca24fec34e2aff8837e0d28d9d85699",
- "size": 1820287,
- "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/02-tally-entry_v1.5.5.zip",
+ "sha256": "581b04f8e41501b7e59e1e2bdee7b13e9fd138e3eda57b5e2a20d55085f0294b",
+ "size": 1867043,
+ "zip": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/02-tally-entry_v1.6.0.zip",
  "pythons": [
   "cp310",
   "cp311",
@@ -22,5 +22,5 @@
   "cp313",
   "cp314"
  ],
- "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/MD_Tally_Pro_Setup_v1.5.5.exe"
+ "setup_url": "https://raw.githubusercontent.com/mdassociatesvapi-ship-it/md-smart-ai-updates/main/md-tools/02-tally-entry/MD_Tally_Pro_Setup_v1.6.0.exe"
 }
